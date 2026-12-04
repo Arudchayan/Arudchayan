@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero.svg?v=739952" width="880" alt="Arudchayan — ML research engineer. 2,003/2,003 speech playback; 0.60 → 0.00 blinded detection; 16/16 agent boundary. Open to research engineering roles."/></p>
+<p align="center"><img src="assets/hero.svg?v=739954" width="880" alt="Arudchayan — ML research engineer. 2,003/2,003 speech playback; 0.60 → 0.00 blinded detection; 16/16 agent boundary. Open to research engineering roles."/></p>
 
 <p align="center"><sub><strong>2,003/2,003</strong> speech playback · <strong>0.60 → 0.00</strong> blinded detection · <strong>16/16</strong> agent boundary</sub></p>
 
@@ -46,37 +46,16 @@ Scholarly workspace for papers, notes, ideas, a Today plan, Focus Studio, and DO
 
 ## 03 · Field notes
 
-<p align="center"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/10079.gif" alt="Mega Rayquaza" width="72" height="72"/> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/715.gif" alt="Noivern" width="72" height="72"/> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/807.gif" alt="Zeraora" width="72" height="72"/> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/376.gif" alt="Metagross" width="72" height="72"/> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/94.gif" alt="Gengar" width="72" height="72"/> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/724.gif" alt="Decidueye" width="72" height="72"/></p>
+<p align="center"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/715.gif" alt="Noivern" width="72" height="72"/> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/384.gif" alt="Rayquaza" width="72" height="72"/> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/807.gif" alt="Zeraora" width="72" height="72"/> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/94.gif" alt="Gengar" width="72" height="72"/> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/376.gif" alt="Metagross" width="72" height="72"/> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/724.gif" alt="Decidueye" width="72" height="72"/></p>
 
-**Seed 739952** · Sky Tyrant Ascendant · **Mega Rayquaza** lead · ☀️ Clear Skies
-**Roster:** Mega Rayquaza, Noivern, Zeraora, Metagross, Gengar, Decidueye
-**Quest:** Review a PR to teach Alakazam 'Future Sight'.
+**Seed 739954** · Ultrasonic Night Raider · **Noivern** lead · ❄️ Snow
+**Roster:** Noivern, Rayquaza, Zeraora, Gengar, Metagross, Decidueye
+**Quest:** Push a commit before noon to outspeed Rival Weavile.
 
 <details>
 <summary>Open the full trainer card — squad dossiers, type intel, gym log</summary>
 
 ### Squad dossiers
-
-<details>
-<summary>⚔️ <strong>Mega Rayquaza</strong> · 🐉DRAGON / 🕊️FLYING</summary>
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/10079.gif" alt="Mega Rayquaza" width="160" height="160"/>
-<br/><img src="assets/stats_rayquaza-mega.svg?v=2" width="240" height="264" alt="Stats Radar"/>
-</div>
-
-- **Base Stat Total:** 780
-- **Top Stat:** Attack (180)
-- **Ability:** Delta Stream
-- **Nature:** Hasty
-- **Held Item:** Heavy-Duty Boots
-- **EV Spread:** 252 SpA / 4 SpD / 252 Spe
-- **Signature Moves:**
-  - 🕊️ Dragon Ascent · Physical · 120 BP
-  - 🐉 Dragon Dance · Status · Utility
-  - 🕊️ Defog · Status · Utility
-  - 🕊️ Hurricane · Special · 110 BP
-</details>
 
 <details>
 <summary>⚔️ <strong>Noivern</strong> · 🕊️FLYING / 🐉DRAGON</summary>
@@ -97,6 +76,27 @@ Scholarly workspace for papers, notes, ideas, a Today plan, Focus Studio, and DO
   - 🕊️ Defog · Status · Utility
   - 🕊️ Hurricane · Special · 110 BP
   - 🐉 Dragon Pulse · Special · 85 BP
+</details>
+
+<details>
+<summary>⚔️ <strong>Rayquaza</strong> · 🐉DRAGON / 🕊️FLYING</summary>
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/384.gif" alt="Rayquaza" width="160" height="160"/>
+<br/><img src="assets/stats_rayquaza.svg?v=2" width="240" height="264" alt="Stats Radar"/>
+</div>
+
+- **Base Stat Total:** 680
+- **Top Stat:** Attack (150)
+- **Ability:** Air Lock
+- **Nature:** Mild
+- **Held Item:** Heavy-Duty Boots
+- **EV Spread:** 252 HP / 252 SpA / 4 SpD
+- **Signature Moves:**
+  - 🕊️ Dragon Ascent · Physical · 120 BP
+  - 🐉 Dragon Dance · Status · Utility
+  - 🕊️ Defog · Status · Utility
+  - 🕊️ Hurricane · Special · 110 BP
 </details>
 
 <details>
@@ -121,6 +121,27 @@ Scholarly workspace for papers, notes, ideas, a Today plan, Focus Studio, and DO
 </details>
 
 <details>
+<summary>⚔️ <strong>Gengar</strong> · 👻GHOST / ☠️POISON</summary>
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/94.gif" alt="Gengar" width="160" height="160"/>
+<br/><img src="assets/stats_gengar.svg?v=2" width="240" height="264" alt="Stats Radar"/>
+</div>
+
+- **Base Stat Total:** 500
+- **Top Stat:** Special-Attack (130)
+- **Ability:** Cursed Body
+- **Nature:** Timid
+- **Held Item:** Choice Specs
+- **EV Spread:** 252 SpA / 4 SpD / 252 Spe
+- **Signature Moves:**
+  - ☠️ Toxic · Status · Utility
+  - ☠️ Toxic Spikes · Status · Utility
+  - 👻 Shadow Ball · Special · 80 BP
+  - ☠️ Sludge Wave · Special · 95 BP
+</details>
+
+<details>
 <summary>⚔️ <strong>Metagross</strong> · ⚙️STEEL / 🔮PSYCHIC</summary>
 
 <div align="center">
@@ -139,27 +160,6 @@ Scholarly workspace for papers, notes, ideas, a Today plan, Focus Studio, and DO
   - ⚪ Protect · Status · Utility
   - 🪨 Stealth Rock · Status · Utility
   - 🌍 Earthquake · Physical · 100 BP
-</details>
-
-<details>
-<summary>⚔️ <strong>Gengar</strong> · 👻GHOST / ☠️POISON</summary>
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/94.gif" alt="Gengar" width="160" height="160"/>
-<br/><img src="assets/stats_gengar.svg?v=2" width="240" height="264" alt="Stats Radar"/>
-</div>
-
-- **Base Stat Total:** 500
-- **Top Stat:** Special-Attack (130)
-- **Ability:** Cursed Body
-- **Nature:** Timid
-- **Held Item:** Life Orb
-- **EV Spread:** 252 SpA / 4 SpD / 252 Spe
-- **Signature Moves:**
-  - ☠️ Toxic · Status · Utility
-  - ☠️ Toxic Spikes · Status · Utility
-  - 👻 Shadow Ball · Special · 80 BP
-  - ☠️ Sludge Wave · Special · 95 BP
 </details>
 
 <details>
@@ -185,43 +185,43 @@ Scholarly workspace for papers, notes, ideas, a Today plan, Focus Studio, and DO
 
 ### Type coverage &amp; defensive analysis
 
-- 🐉 **DRAGON** ×2
 - 🕊️ **FLYING** ×2
+- 🐉 **DRAGON** ×2
 - 👻 **GHOST** ×2
 - ⚡ **ELECTRIC** ×1
+- ☠️ **POISON** ×1
 - ⚙️ **STEEL** ×1
 - 🔮 **PSYCHIC** ×1
-- ☠️ **POISON** ×1
 - 🌿 **GRASS** ×1
 
 ### ⚠️ Critical Weaknesses (3+ Pokemon)
 - 🧊 **ICE** threatens 3 team members
 - 🌍 **GROUND** threatens 3 team members
-- 👻 **GHOST** threatens 3 team members
 - 🌙 **DARK** threatens 3 team members
+- 👻 **GHOST** threatens 3 team members
 
 ### ⚡ Moderate Weaknesses (2 Pokemon)
+- 🪨 **ROCK** hits 2 team members
 - 🐉 **DRAGON** hits 2 team members
 - ⚡ **ELECTRIC** hits 2 team members
 - ✨ **FAIRY** hits 2 team members
-- 🪨 **ROCK** hits 2 team members
-- 🐛 **BUG** hits 2 team members
 - 🔥 **FIRE** hits 2 team members
+- 🐛 **BUG** hits 2 team members
 
 ### Encounter of the day
 
 <details>
-<summary>🎲 Encounter: Tyranitar</summary>
+<summary>🎲 Encounter: Magikarp</summary>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/248.gif" alt="Tyranitar" width="150" height="150"/>
+<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/129.gif" alt="Magikarp" width="150" height="150"/>
 </div>
 
 - **Rarity Signal:** Wild Encounter
-- **Type Signal:** 🪨ROCK 🌙DARK
-- **Height / Weight:** 2.0m · 202.0kg
-- **Abilities:** Sand Stream, Unnerve
-- **Pokédex Insight:** Its body can't be harmed by any sort of attack, so it is very eager to make challenges against enemies.
+- **Type Signal:** 💧WATER
+- **Height / Weight:** 0.9m · 10.0kg
+- **Abilities:** Swift Swim, Rattled
+- **Pokédex Insight:** In the distant past, it was somewhat stronger than the horribly weak descendants that exist today.
 - **Encounter Telemetry:** Routine scouting ping—deploy capture drones at your discretion.
 
 </details>
@@ -237,15 +237,6 @@ Scholarly workspace for papers, notes, ideas, a Today plan, Focus Studio, and DO
 Copy this to import the current team into Pokémon Showdown:
 
 ```
-Mega Rayquaza @ Heavy-Duty Boots
-Ability: Delta Stream
-EVs: 252 SpA / 4 SpD / 252 Spe
-Hasty Nature
-- Dragon Ascent
-- Dragon Dance
-- Defog
-- Hurricane
-
 Noivern @ Heavy-Duty Boots
 Ability: Infiltrator
 EVs: 252 SpA / 4 SpD / 252 Spe
@@ -254,6 +245,15 @@ Timid Nature
 - Defog
 - Hurricane
 - Dragon Pulse
+
+Rayquaza @ Heavy-Duty Boots
+Ability: Air Lock
+EVs: 252 HP / 252 SpA / 4 SpD
+Mild Nature
+- Dragon Ascent
+- Dragon Dance
+- Defog
+- Hurricane
 
 Zeraora @ Choice Scarf
 Ability: Volt Absorb
@@ -264,6 +264,15 @@ Jolly Nature
 - Close Combat
 - Knock Off
 
+Gengar @ Choice Specs
+Ability: Cursed Body
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Toxic
+- Toxic Spikes
+- Shadow Ball
+- Sludge Wave
+
 Metagross @ Leftovers
 Ability: Clear Body
 EVs: 252 HP / 252 Atk / 4 Def
@@ -272,15 +281,6 @@ Adamant Nature
 - Protect
 - Stealth Rock
 - Earthquake
-
-Gengar @ Life Orb
-Ability: Cursed Body
-EVs: 252 SpA / 4 SpD / 252 Spe
-Timid Nature
-- Toxic
-- Toxic Spikes
-- Shadow Ball
-- Sludge Wave
 
 Decidueye @ Leftovers
 Ability: Long Reach
@@ -307,4 +307,4 @@ The README rebuilds itself daily in GitHub Actions: [`scripts/build_readme.py`](
 
 ---
 
-<sub>README last rebuilt on 2026-12-02 21:17 UTC. The next daily rotation is generated by GitHub Actions.</sub>
+<sub>README last rebuilt on 2026-12-04 00:51 UTC. The next daily rotation is generated by GitHub Actions.</sub>
