@@ -697,6 +697,7 @@ hero_alt = "Arudchayan — ML research engineer. " + "; ".join(
 replacements = {
     '{HERO_BANNER}': f'<p align="center"><img src="{hero_banner}?v={day_number}" width="880" alt="{hero_alt}"/></p>',
     '{PROOF_ROW}': proof_row,
+    '{PROOF_ZONOS3}': proofs_by_key.get('zonos3', {}).get('value', ''),
     '{PROOF_TURNWAVE}': proofs_by_key.get('turnwave', {}).get('value', ''),
     '{PROOF_TRACESCOPE}': proofs_by_key.get('tracescope', {}).get('value', ''),
     '{PROOF_AGENTGATE}': proofs_by_key.get('agentgate', {}).get('value', ''),

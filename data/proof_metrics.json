@@ -1,5 +1,14 @@
 [
   {
+    "key": "zonos3",
+    "value": "632.71 MiB",
+    "label": "EDGE TTS BACKBONE",
+    "source": "ZONOS3",
+    "status": "public",
+    "note": "0.22–0.26× RTF p50 on a 4 GB RTX 3050",
+    "url": "https://github.com/Arudchayan/zonos3-mini-vibrant"
+  },
+  {
     "key": "turnwave",
     "value": "2,003/2,003",
     "label": "SPEECH PLAYBACK",

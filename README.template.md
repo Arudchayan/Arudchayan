@@ -2,9 +2,16 @@
 
 {PROOF_ROW}
 
-<p align="center"><sub>Evaluation harnesses for small models · monitorability &amp; agent safety · open to research engineering roles</sub></p>
+<p align="center"><sub>Local speech systems · evaluation harnesses for small models · open to research engineering roles</sub></p>
 
 ## 01 · Selected research
+
+### [ZONOS3-Mini-Vibrant](https://github.com/Arudchayan/zonos3-mini-vibrant)
+<sub><code>PyTorch</code> · <code>GGUF</code> · <code>activation steering</code> · public · <a href="https://arudchayan.com/zonos">case study</a> · <a href="https://huggingface.co/spaces/ArudchayanMAN/zonos3-vibrant-podium">listen</a></sub>
+
+Independent English edge TTS fine-tune of `Zyphra/ZONOS3-Mini` on raw ZAC-1 teacher tokens plus 12% CC-BY-4.0 speech, with a 25 KB Layer-9 steering pack and a 4 GB laptop evaluation.
+
+> **Finding:** sampled EmergentTTS (`n=180`) WeSpeaker **0.7883 → 0.8406** (+0.0522; 39.2% of the 61B teacher gap, on training voices); Seed-TTS EN word errors **39 → 36** of 2,190. On a 4 GB RTX 3050: **0.22–0.26×** RTF p50, **0/3** reliability seeds passed the locked gate. Self-published report; whisper steering costs speaker similarity and the human pilot is `n=1`.
 
 ### [Turnwave](https://github.com/Arudchayan/Turnwave)
 <sub><code>Python</code> · <code>evals</code> · public</sub>
@@ -101,10 +108,12 @@ The README rebuilds itself daily in GitHub Actions: [`scripts/build_readme.py`](
 
 ## Contact
 
+- **Email:** [arudchayan01@gmail.com](mailto:arudchayan01@gmail.com)
+- **Website & case studies:** [arudchayan.com](https://arudchayan.com)
 - **GitHub:** [@Arudchayan](https://github.com/Arudchayan)
 - **LinkedIn:** [in/arudchayan](https://www.linkedin.com/in/arudchayan/)
-- **Open to:** research engineering, ML systems, evaluation, and reinforcement learning roles.
-- **Best way to reach me:** a LinkedIn message or an issue/discussion on any repo.
+- **Open to:** speech ML, research engineering, evaluation, and ML systems roles.
+- **Best way to reach me:** email or a LinkedIn message.
 
 ---
 

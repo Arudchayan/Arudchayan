@@ -603,8 +603,8 @@ def generate_field_guide_hero(
   <text x="30" y="141" font-family="{SERIF}" font-size="37" fill="{INK}" letter-spacing="-0.7">whether the check works.</text>
 
   {_field_text(30, 166, "ABSTRACT", size=6.8, tracking=2.4, fill=FIELD_RED)}
-  <text x="30" y="183" font-family="{SERIF}" font-size="11.4" fill="{SOFT_INK}">Evaluation harnesses for small models: monitorability, agent-safety gates,</text>
-  <text x="30" y="198" font-family="{SERIF}" font-size="11.4" fill="{SOFT_INK}">and reproducible systems.</text>
+  <text x="30" y="183" font-family="{SERIF}" font-size="11.4" fill="{SOFT_INK}">Local speech systems and evaluation harnesses: expressive edge TTS,</text>
+  <text x="30" y="198" font-family="{SERIF}" font-size="11.4" fill="{SOFT_INK}">monitorability, agent-safety gates, and reproducible experiments.</text>
 
   {_field_rule(30, 208, 520, 208, FIELD_RULE, 0.9)}
   {_field_rule(30, 208, 46, 208, FIELD_RED, 1.6)}
