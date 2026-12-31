@@ -202,18 +202,18 @@ Scholarly workspace for papers, notes, ideas, a Today plan, Focus Studio, and DO
 - 🔮 **PSYCHIC** ×1
 
 ### ⚠️ Critical Weaknesses (3+ Pokemon)
-- 👻 **GHOST** threatens 3 team members
 - 🌍 **GROUND** threatens 3 team members
+- 👻 **GHOST** threatens 3 team members
 - 🌙 **DARK** threatens 3 team members
 - 🧊 **ICE** threatens 3 team members
 
 ### ⚡ Moderate Weaknesses (2 Pokemon)
-- 🐛 **BUG** hits 2 team members
 - 🔥 **FIRE** hits 2 team members
+- 🐛 **BUG** hits 2 team members
 - ⚡ **ELECTRIC** hits 2 team members
-- ✨ **FAIRY** hits 2 team members
-- 🪨 **ROCK** hits 2 team members
 - 🐉 **DRAGON** hits 2 team members
+- 🪨 **ROCK** hits 2 team members
+- ✨ **FAIRY** hits 2 team members
 
 ### Encounter of the day
 
